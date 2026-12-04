@@ -1,0 +1,29 @@
+{
+  "slug": "bling-fiscal-guard-auditor-de-ncm-e-icms-st",
+  "name": "Bling Fiscal Guard: Auditor de NCM e ICMS-ST",
+  "platform": "bling",
+  "niche": "Bling Central de Extensões • Fiscal & Compliance",
+  "pitch_summary": "Audita automaticamente códigos NCM, CEST e CFOP de pedidos e produtos no Bling para prevenir rejeições de NF-e e bitributação de ICMS-ST. O motor valida protocolos interestaduais em tempo real antes da emissão da nota, garantindo conformidade com o regime tributário do lojista.",
+  "price_display": "R$ 129,90/mês",
+  "actions": [
+    "audit_ncm_cest_match",
+    "validate_interstate_cfop",
+    "calculate_st_divergence"
+  ],
+  "sample_payload": {
+    "ncm_code": "61091000",
+    "cest_code": "2805900",
+    "origin_uf": "SP",
+    "dest_uf": "RJ",
+    "sale_price": 149.9,
+    "tax_regime": "Simples Nacional",
+    "is_final_consumer": true
+  },
+  "scopes": [
+    "produtos.read",
+    "produtos.write",
+    "pedidos.read",
+    "notas_fiscais.read"
+  ],
+  "payment_url": "https://buy.stripe.com/28EaEZ1RLbSqaWo6g39MY0W"
+}
